@@ -2,16 +2,14 @@
 
 import type { SubmitEvent } from 'react';
 import { portfolio } from '@/data/portfolio';
+import { buildMailto } from '@/lib/mailto';
 
 export function Contact() {
   // A static site has no server, so the form hands the message to the visitor's email app
   function openEmail(e: SubmitEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = new FormData(e.currentTarget);
-    const who = String(form.get('who')).trim(), message = String(form.get('msg')).trim();
-    const subject = encodeURIComponent(`Portfolio message from ${who}`);
-    const body = encodeURIComponent(`${message}\n\n${who}`);
-    window.location.href = `mailto:${portfolio.email}?subject=${subject}&body=${body}`;
+    window.location.href = buildMailto(portfolio.email, String(form.get('who')), String(form.get('msg')));
   }
 
   return (

@@ -1,0 +1,27 @@
+- heading "About" [level=2]
+- term: years building software
+- definition: "6"
+- term: corporate accounts onboarded
+- definition: /\d+\+/
+- term: active AWS architect certifications
+- definition: "2"
+- paragraph: "I build banking products end to end: React and Next.js on the front, Python and FastAPI behind them, and the pipelines that ship both. I currently lead engineering on a corporate banking platform in Bengaluru."
+- paragraph: /Before that I spent four years at PwC on web and mobile apps for Fortune \d+ clients\. Outside client work I practise data structures and algorithms, explore AI, and turn up at React Bangalore and AWS user group meetups\./
+- paragraph: /B\.E\. in Information Science and Engineering, M\.S\. Ramaiah Institute of Technology, \d+ to \d+\./
+- list "Technologies":
+  - listitem:
+    - list:
+      - listitem: React
+      - listitem: Next.js
+      - listitem: TypeScript
+  - listitem:
+    - list:
+      - listitem: Python
+      - listitem: FastAPI
+      - listitem: Node.js
+      - listitem: Swift
+  - listitem:
+    - list:
+      - listitem: AWS
+      - listitem: MongoDB
+      - listitem: Azure DevOps

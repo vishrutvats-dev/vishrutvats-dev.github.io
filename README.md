@@ -12,4 +12,16 @@ npm run build      # writes the static site to ./out
 - `components/`: one component per section or chart
 - `app/`: page, layout and styles
 
-Pushing to `main` builds and deploys the site through GitHub Actions.
+## Tests
+
+```bash
+npx playwright install chromium   # once
+npm test                          # Jest and React Testing Library
+npm run test:coverage
+npm run build && npm run test:e2e # Playwright, against the exported site
+npm run test:update               # accept intended changes to snapshots
+```
+
+Picture snapshots depend on the operating system's fonts. The saved ones were taken on Windows; on another system, run `npx playwright test --update-snapshots` first. GitHub skips them and runs everything else.
+
+Pushing to `main` tests, builds and deploys the site through GitHub Actions.

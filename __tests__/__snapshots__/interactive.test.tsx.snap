@@ -1,0 +1,459 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`BrickGame keeps exactly one brick red as you tap 1`] = `
+<div>
+  <div
+    aria-label="Red Brick White Brick game"
+    class="board"
+    role="group"
+  >
+    <button
+      aria-label="Brick 1"
+      aria-pressed="false"
+      type="button"
+    />
+    <button
+      aria-label="Brick 2"
+      aria-pressed="false"
+      type="button"
+    />
+    <button
+      aria-label="Brick 3"
+      aria-pressed="false"
+      type="button"
+    />
+    <button
+      aria-label="Brick 4"
+      aria-pressed="false"
+      type="button"
+    />
+    <button
+      aria-label="Brick 5"
+      aria-pressed="true"
+      type="button"
+    />
+    <button
+      aria-label="Brick 6"
+      aria-pressed="false"
+      type="button"
+    />
+    <button
+      aria-label="Brick 7"
+      aria-pressed="false"
+      type="button"
+    />
+    <button
+      aria-label="Brick 8"
+      aria-pressed="false"
+      type="button"
+    />
+    <button
+      aria-label="Brick 9"
+      aria-pressed="false"
+      type="button"
+    />
+  </div>
+</div>
+`;
+
+exports[`Contact opens an email holding what the visitor typed 1`] = `
+<div>
+  <section
+    class="wrap contact"
+    id="contact"
+  >
+    <h2>
+      Contact
+    </h2>
+    <p>
+      Have a question or want to work together? Write it here and your email app will open with the message ready to send.
+    </p>
+    <form>
+      <label
+        for="who"
+      >
+        Name
+      </label>
+      <input
+        autocomplete="name"
+        id="who"
+        name="who"
+        required=""
+      />
+      <label
+        for="msg"
+      >
+        Message
+      </label>
+      <textarea
+        id="msg"
+        name="msg"
+        required=""
+        rows="5"
+      />
+      <button
+        class="btn"
+      >
+        Open in email
+      </button>
+    </form>
+  </section>
+</div>
+`;
+
+exports[`SkillGraph lists each technology once and draws a line for every use 1`] = `
+<div>
+  <div
+    class="graph"
+  >
+    <svg
+      aria-hidden="true"
+    >
+      <path
+        d="M0 0C0 0 0 0 0 0"
+        stroke="var(--c)"
+      />
+      <path
+        d="M0 0C0 0 0 0 0 0"
+        stroke="var(--c)"
+      />
+      <path
+        d="M0 0C0 0 0 0 0 0"
+        stroke="var(--c)"
+      />
+      <path
+        d="M0 0C0 0 0 0 0 0"
+        stroke="var(--c)"
+      />
+      <path
+        d="M0 0C0 0 0 0 0 0"
+        stroke="var(--c)"
+      />
+      <path
+        d="M0 0C0 0 0 0 0 0"
+        stroke="var(--c)"
+      />
+      <path
+        d="M0 0C0 0 0 0 0 0"
+        stroke="var(--a)"
+      />
+      <path
+        d="M0 0C0 0 0 0 0 0"
+        stroke="var(--a)"
+      />
+      <path
+        d="M0 0C0 0 0 0 0 0"
+        stroke="var(--a)"
+      />
+      <path
+        d="M0 0C0 0 0 0 0 0"
+        stroke="var(--a)"
+      />
+      <path
+        d="M0 0C0 0 0 0 0 0"
+        stroke="var(--a)"
+      />
+      <path
+        d="M0 0C0 0 0 0 0 0"
+        stroke="var(--a)"
+      />
+      <path
+        d="M0 0C0 0 0 0 0 0"
+        stroke="var(--a)"
+      />
+      <path
+        d="M0 0C0 0 0 0 0 0"
+        stroke="var(--a)"
+      />
+      <path
+        d="M0 0C0 0 0 0 0 0"
+        stroke="var(--a)"
+      />
+      <path
+        d="M0 0C0 0 0 0 0 0"
+        stroke="var(--b)"
+      />
+      <path
+        d="M0 0C0 0 0 0 0 0"
+        stroke="var(--d)"
+      />
+      <path
+        d="M0 0C0 0 0 0 0 0"
+        stroke="var(--d)"
+      />
+      <path
+        d="M0 0C0 0 0 0 0 0"
+        stroke="var(--d)"
+      />
+    </svg>
+    <div
+      class="l"
+    >
+      <button
+        aria-pressed="false"
+        style="--k: var(--c);"
+        type="button"
+      >
+        Publicis Sapient
+      </button>
+      <button
+        aria-pressed="false"
+        style="--k: var(--a);"
+        type="button"
+      >
+        PwC
+      </button>
+      <button
+        aria-pressed="false"
+        style="--k: var(--b);"
+        type="button"
+      >
+        Razorpay
+      </button>
+      <button
+        aria-pressed="false"
+        style="--k: var(--d);"
+        type="button"
+      >
+        Side projects
+      </button>
+    </div>
+    <div
+      class="r"
+    >
+      <button
+        aria-pressed="false"
+        type="button"
+      >
+        React
+      </button>
+      <button
+        aria-pressed="false"
+        type="button"
+      >
+        Next.js
+      </button>
+      <button
+        aria-pressed="false"
+        type="button"
+      >
+        Module Federation
+      </button>
+      <button
+        aria-pressed="false"
+        type="button"
+      >
+        Python
+      </button>
+      <button
+        aria-pressed="false"
+        type="button"
+      >
+        FastAPI
+      </button>
+      <button
+        aria-pressed="false"
+        type="button"
+      >
+        Azure CI/CD
+      </button>
+      <button
+        aria-pressed="false"
+        type="button"
+      >
+        React Native
+      </button>
+      <button
+        aria-pressed="false"
+        type="button"
+      >
+        Swift
+      </button>
+      <button
+        aria-pressed="false"
+        type="button"
+      >
+        Node.js
+      </button>
+      <button
+        aria-pressed="false"
+        type="button"
+      >
+        Reactflow and Recharts
+      </button>
+      <button
+        aria-pressed="false"
+        type="button"
+      >
+        Auth0
+      </button>
+      <button
+        aria-pressed="false"
+        type="button"
+      >
+        Jest
+      </button>
+      <button
+        aria-pressed="false"
+        type="button"
+      >
+        JavaScript
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Timeline runs the current role up to the present month 1`] = `
+<div>
+  <div
+    class="timeline"
+    style="--n: 7;"
+  >
+    <div
+      class="row"
+    >
+      <p>
+        Razorpay
+        <small>
+          Software Engineer Intern
+        </small>
+      </p>
+      <div
+        class="track"
+      >
+        <i
+          style="left: 0%; width: 4.761904761904762%; --k: var(--b);"
+        />
+      </div>
+    </div>
+    <div
+      class="row"
+    >
+      <p>
+        PwC
+        <small>
+          Associate Software Engineer
+        </small>
+      </p>
+      <div
+        class="track"
+      >
+        <i
+          style="left: 9.523809523809524%; width: 54.761904761904766%; --k: var(--a);"
+        />
+      </div>
+    </div>
+    <div
+      class="row"
+    >
+      <p>
+        PwC
+        <small>
+          Senior Associate
+        </small>
+      </p>
+      <div
+        class="track"
+      >
+        <i
+          style="left: 64.28571428571429%; width: 4.761904761904759%; --k: var(--a);"
+        />
+      </div>
+    </div>
+    <div
+      class="row"
+    >
+      <p>
+        Publicis Sapient
+        <small>
+          Senior Associate Software Engineer
+        </small>
+      </p>
+      <div
+        class="track"
+      >
+        <i
+          style="left: 70.23809523809524%; width: 29.76190476190476%; --k: var(--c);"
+        />
+      </div>
+    </div>
+    <div
+      class="row"
+    >
+      <p>
+        AWS certifications
+        <small>
+          Shown when first earned
+        </small>
+      </p>
+      <div
+        class="track pins"
+      >
+        <b
+          style="left: 19.047619047619047%; top: 4px;"
+        >
+          Cloud Practitioner
+        </b>
+        <b
+          class="flip"
+          style="left: 60.71428571428571%; top: 32px;"
+        >
+          Architect, Associate
+        </b>
+        <b
+          class="flip"
+          style="left: 78.57142857142857%; top: 60px;"
+        >
+          Architect, Professional
+        </b>
+      </div>
+    </div>
+    <div
+      aria-hidden="true"
+      class="row"
+    >
+      <p />
+      <div
+        class="track ax"
+      >
+        <span
+          style="left: 0%;"
+        >
+          2020
+        </span>
+        <span
+          style="left: 14.285714285714285%;"
+        >
+          2021
+        </span>
+        <span
+          style="left: 28.57142857142857%;"
+        >
+          2022
+        </span>
+        <span
+          style="left: 42.857142857142854%;"
+        >
+          2023
+        </span>
+        <span
+          style="left: 57.14285714285714%;"
+        >
+          2024
+        </span>
+        <span
+          style="left: 71.42857142857143%;"
+        >
+          2025
+        </span>
+        <span
+          style="left: 85.71428571428571%;"
+        >
+          2026
+        </span>
+      </div>
+    </div>
+  </div>
+</div>
+`;

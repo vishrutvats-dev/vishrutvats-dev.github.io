@@ -1,0 +1,7 @@
+- heading "Contact" [level=2]
+- paragraph: Have a question or want to work together? Write it here and your email app will open with the message ready to send.
+- text: Name
+- textbox "Name" [required]
+- text: Message
+- textbox "Message" [required]
+- button "Open in email"

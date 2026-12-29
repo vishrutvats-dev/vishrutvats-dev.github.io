@@ -1,0 +1,32 @@
+- heading "Projects" [level=2]
+- article:
+  - img "Illustration of one host app made of separately built modules": Host app Company Users Approval Live Onboarding module Submit Accounts module Users module
+  - heading "Corporate onboarding Micro-frontend platform" [level=3]
+  - paragraph: /Two products built from scratch for Kotak FYN and joined with React Module Federation\. One onboarding flow now serves \d+\+ corporate accounts across \d+\+ corporate profiles\./
+  - paragraph: Client work. The picture is an illustration, not the real screen.
+- article:
+  - img "Illustration of a customer dashboard with profile, holdings and activity": Customer Contact Relationship value Holdings Recent activity
+  - heading /Customer \d+ Banking web app/ [level=3]
+  - paragraph: /A server-rendered Next\.js application that gives a \d+-degree view of affluent customers, built with custom hooks and API routes\./
+  - paragraph: Client work. The picture is an illustration, not the real screen.
+- article:
+  - group "Red Brick White Brick game":
+    - button "Brick 1"
+    - button "Brick 2"
+    - button "Brick 3"
+    - button "Brick 4"
+    - button "Brick 5" [pressed]
+    - button "Brick 6"
+    - button "Brick 7"
+    - button "Brick 8"
+    - button "Brick 9"
+  - heading "Red Brick White Brick Grid game, playable here" [level=3]
+  - paragraph: Tap a cell and it turns red; the last red one turns white again. Built in both React and React Native.
+  - link "React code":
+    - /url: https://github.com/vishrutvats-dev/red-brick-white-brick
+  - link "React Native code":
+    - /url: https://github.com/vishrutvats-dev/react-native-red-brick-white-brick
+- article:
+  - img "Illustration of news snippets being sorted into categories": Sport Business Science and tech United States Entertainment Model
+  - heading "News Communique Machine learning classifier" [level=3]
+  - paragraph: A three-person university project that reads news snippets and sorts them into categories such as sport, business, and science and technology.

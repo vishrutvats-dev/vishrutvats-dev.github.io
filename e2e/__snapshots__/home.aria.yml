@@ -1,0 +1,6 @@
+- heading "Hello, I'm Vishrut. I'm a full-stack engineer." [level=1]:
+  - text: ""
+  - emphasis: Vishrut
+  - text: ""
+- link "View my work":
+  - /url: "#projects"

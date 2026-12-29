@@ -1,0 +1,57 @@
+- heading "Experience" [level=2]
+- paragraph: Razorpay Software Engineer Intern
+- paragraph: PwC Associate Software Engineer
+- paragraph: PwC Senior Associate
+- paragraph: Publicis Sapient Senior Associate Software Engineer
+- paragraph: AWS certifications Shown when first earned
+- text: Cloud Practitioner Architect, Associate Architect, Professional
+- article:
+  - heading "Publicis Sapient" [level=3]
+  - paragraph: /Dec \d+ to present/
+  - paragraph: Senior Associate Software Engineer, consulting on-site for Kotak Mahindra Bank
+  - list:
+    - listitem: Leads engineering on Kotak FYN, the bank’s corporate banking platform.
+    - listitem: Replaced legacy services with Python and FastAPI microservices for high-throughput B2B transactions.
+    - listitem: Set up Azure CI/CD pipelines that ship containerised services to production.
+- article:
+  - heading "PwC" [level=3]
+  - paragraph: /Sept \d+ to Oct \d+/
+  - paragraph: /Associate to Senior Associate Software Engineer, Fortune \d+ clients/
+  - list:
+    - listitem: Delivered web and mobile products in React, React Native and Swift for banking, retail, healthcare and insurance.
+    - listitem: Built REST APIs and middleware in Python, FastAPI and Node.js.
+    - listitem: Appreciated by Kaiser Permanente and The Coca-Cola Company for clean code and architecture.
+- article:
+  - heading "Razorpay" [level=3]
+  - paragraph: /Jan to Apr \d+/
+  - paragraph: Software Engineer Intern
+  - list:
+    - listitem: Automated Virtual Private Address (VPA) verification and customer onboarding with Python.
+- figure "What I used where Pick a workplace or a technology to trace it.":
+  - heading "What I used where" [level=3]
+  - paragraph: Pick a workplace or a technology to trace it.
+  - button "Publicis Sapient"
+  - button "PwC"
+  - button "Razorpay"
+  - button "Side projects"
+  - button "React"
+  - button "Next.js"
+  - button "Module Federation"
+  - button "Python"
+  - button "FastAPI"
+  - button "Azure CI/CD"
+  - button "React Native"
+  - button "Swift"
+  - button "Node.js"
+  - button "Reactflow and Recharts"
+  - button "Auth0"
+  - button "Jest"
+  - button "JavaScript"
+- figure "Measured results Percentages, each measured on its own project.":
+  - heading "Measured results" [level=3]
+  - paragraph: Percentages, each measured on its own project.
+  - paragraph: /Legacy Objective-C code migrated to Swift PwC \d+%/
+  - paragraph: /Faster transaction processing PwC \d+ to \d+%/
+  - paragraph: /Faster detection of fraudulent transactions Razorpay \d+%/
+  - paragraph: /Faster screen loads on Customer \d+ Publicis Sapient \d+%/
+  - paragraph: /Growth in VPA creation Razorpay \d+%/
