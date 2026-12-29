@@ -2,124 +2,84 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Vishrut Vats, full-stack engineer</title>
+<title>Vishrut Vats | Full-stack engineer</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Vishrut Vats is a full-stack engineer in Bengaluru building banking products with React, Next.js, Python and FastAPI. AWS Certified Solutions Architect, Professional.">
-<meta property="og:title" content="Vishrut Vats, full-stack engineer">
-<meta property="og:description" content="Banking products with React, Next.js, Python and FastAPI. The landing page is a canvas you can rearrange.">
+<meta property="og:title" content="Vishrut Vats | Full-stack engineer">
+<meta property="og:description" content="Banking products with React, Next.js, Python and FastAPI.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#2346e8">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232346e8'/%3E%3Cpath d='M8 9l8 15 8-15' fill='none' stroke='%23ffcf33' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#16181d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316181d'/%3E%3Cpath d='M4 9l6 14 6-14 6 14 6-14' fill='none' stroke='%232fe0c2' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@600;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<a class="skip" href="#work">Skip to experience</a>
-<header class="top">
-  <a class="brand" href="#canvas">Vishrut Vats</a>
-  <nav aria-label="Main">
-    <a href="#work">Experience</a>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a class="cta" href="#contact">Contact</a>
-  </nav>
-</header>
+<section id="home" class="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div>
+    <h1>Hello, I'm <em>Vishrut</em>.<br>I'm a full-stack engineer.</h1>
+    <a class="btn" href="#projects">View my work <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v11M3 8.5l5 5 5-5"/></svg></a>
+  </div>
+</section>
+
+<nav class="nav" aria-label="Main">
+  <a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+</nav>
 
 <main>
-<section id="canvas" class="stage" aria-label="Interactive canvas. Tab to an object, move it with the arrow keys, delete it with Delete.">
-  <h1 class="sr">Vishrut Vats, full-stack engineer in Bengaluru</h1>
-  <svg id="wires" aria-hidden="true"></svg>
-  <div id="objects"></div>
-  <div id="context" class="bar" role="toolbar" aria-label="Selected object" hidden></div>
-  <div id="tools" class="bar" role="toolbar" aria-label="Canvas tools"></div>
-  <p id="status" class="sr" role="status"></p>
-  <noscript><p class="nojs">Vishrut Vats. Full-stack engineer: React and Next.js in front, Python and FastAPI behind.</p></noscript>
-</section>
+<noscript><p class="wrap">This site needs JavaScript to show its charts and projects. You can reach me at vishrut.vats.developer@gmail.com.</p></noscript>
 
-<section id="work" class="band">
-  <h2>Six years of shipping for banking, retail and healthcare</h2>
-  <article class="job">
-    <p class="fig"><b>500+</b>corporate accounts onboarded through one unified flow, across 40+ corporate profiles</p>
+<section id="about" class="wrap">
+  <h2>About</h2>
+  <div class="about">
     <div>
-      <h3>Publicis Sapient</h3>
-      <p class="meta">Senior Associate Software Engineer, Dec 2024 to present. Consultant to Kotak Mahindra Bank, on-site.</p>
-      <ul>
-        <li>Lead engineer for corporate banking on Kotak FYN. Built two products from scratch and integrated them as micro-frontends with React Module Federation.</li>
-        <li>Replaced legacy services with Python and FastAPI microservices for high-throughput B2B transaction processing.</li>
-        <li>Built a server-rendered Next.js app that gives a 360-degree view of affluent customers, with screens loading 10% faster.</li>
-        <li>Set up Azure CI/CD pipelines that deploy containerised FastAPI services to production.</li>
-      </ul>
+      <dl class="stats">
+        <div><dt>years building software</dt><dd>6</dd></div>
+        <div><dt>corporate accounts onboarded</dt><dd>500+</dd></div>
+        <div><dt>active AWS architect certifications</dt><dd>2</dd></div>
+      </dl>
+      <p>I build banking products end to end: React and Next.js on the front, Python and FastAPI behind them, and the pipelines that ship both. I currently lead engineering on a corporate banking platform in Bengaluru.</p>
+      <p>Before that I spent four years at PwC on web and mobile apps for Fortune 500 clients. Outside client work I practise data structures and algorithms, explore AI, and turn up at React Bangalore and AWS user group meetups.</p>
+      <p>B.E. in Information Science and Engineering, M.S. Ramaiah Institute of Technology, 2016 to 2020.</p>
     </div>
-  </article>
-  <article class="job">
-    <p class="fig"><b>67%</b>of a legacy Objective-C codebase migrated to Swift, on MVVM and MVC</p>
-    <div>
-      <h3>PwC</h3>
-      <p class="meta">Associate to Senior Associate Software Engineer, Sept 2020 to Oct 2024. Fortune 500 clients.</p>
-      <ul>
-        <li>Delivered web and mobile products in React, React Native and Swift for banking, retail, healthcare and insurance clients.</li>
-        <li>Built REST APIs and middleware in Python, FastAPI and Node.js that improved transaction processing by 15% to 50%.</li>
-        <li>Built interactive tracking workflows with Reactflow and Recharts, and integrated OAuth and Auth0.</li>
-        <li>Recognised by Kaiser Permanente and The Coca-Cola Company for clean code and architecture. Promoted to Senior Associate in July 2024.</li>
-      </ul>
-    </div>
-  </article>
-  <article class="job">
-    <p class="fig"><b>25%</b>faster detection of fraudulent transactions, with 10% growth in VPA creation</p>
-    <div>
-      <h3>Razorpay</h3>
-      <p class="meta">Software Engineer Intern, Jan 2020 to Apr 2020.</p>
-      <ul><li>Automated Virtual Private Address verification and customer onboarding with Python scripts.</li></ul>
-    </div>
-  </article>
-</section>
-
-<section id="projects" class="band sun">
-  <h2>Side projects, one of them playable</h2>
-  <div class="projects">
-    <div class="game">
-      <div id="bricks" role="group" aria-label="Red Brick White Brick game board"></div>
-      <h3>Red Brick White Brick</h3>
-      <p>Tap a cell and it turns red; the last red one turns white again. Built in both React and React Native. This board is a small recreation.</p>
-      <p><a href="https://github.com/vishrutvats-dev/red-brick-white-brick">React source</a> <a href="https://github.com/vishrutvats-dev/react-native-red-brick-white-brick">React Native source</a></p>
-    </div>
-    <ul class="list">
-      <li><h3><a href="https://github.com/vishrutvats-dev/react-next-machine-coding">React and Next.js machine coding</a></h3><p>A repository of machine-coding work in React and Next.js.</p></li>
-      <li><h3><a href="https://github.com/vishrutvats-dev/vanilla-js-double-api-call">Double API retrieval</a></h3><p>Plain JavaScript that fills a dropdown from one API, then fetches details for whichever name you pick.</p></li>
-      <li><h3>Heart Disease Predictor</h3><p>University team project comparing logistic regression, naive Bayes, random forest and decision trees on patient data.</p></li>
-      <li><h3>News Communique</h3><p>University team project that uses machine learning to sort news snippets into sport, business, science and more.</p></li>
-    </ul>
+    <ul id="tech" class="tiles" aria-label="Technologies"></ul>
   </div>
 </section>
 
-<section id="skills" class="band">
-  <h2>What I work with</h2>
-  <dl class="skills">
-    <div><dt>Front end</dt><dd>React, Next.js, TypeScript, JavaScript, micro-frontends, server-side rendering, Redux, Zustand, Tailwind CSS, SCSS</dd></div>
-    <div><dt>Back end</dt><dd>Python, FastAPI, Node.js, Express, REST API design, MongoDB, SQL, Firebase</dd></div>
-    <div><dt>Mobile</dt><dd>React Native, Swift, Xcode, MVVM</dd></div>
-    <div><dt>Delivery</dt><dd>Azure DevOps pipelines, Auth0, test-driven development with Jest, agentic AI with Claude and Copilot</dd></div>
-  </dl>
-  <div class="creds">
-    <div><h3>Certifications</h3>
-      <p><strong>AWS Certified Solutions Architect, Professional</strong><br>SAP-C02, July 2025 to July 2028</p>
-      <p><strong>AWS Certified Solutions Architect, Associate</strong><br>SAA-C03, July 2025 to July 2028</p>
-    </div>
-    <div><h3>Education</h3>
-      <p><strong>M.S. Ramaiah Institute of Technology</strong><br>B.E. in Information Science and Engineering, 2016 to 2020</p>
-    </div>
+<section id="experience" class="wrap">
+  <h2>Experience</h2>
+  <div id="timeline" class="timeline"></div>
+  <div id="jobs" class="jobs"></div>
+  <div class="charts">
+    <figure><figcaption><h3>What I used where</h3><p>Pick a workplace or a technology to trace it.</p></figcaption><div id="graph" class="graph"></div></figure>
+    <figure><figcaption><h3>Measured results</h3><p>Percentages, each measured on its own project.</p></figcaption><div id="impact" class="impact"></div></figure>
   </div>
+</section>
+
+<section id="projects">
+  <h2 class="wrap">Projects</h2>
+  <div id="work"></div>
+</section>
+
+<section id="contact" class="wrap contact">
+  <h2>Contact</h2>
+  <p>Have a question or want to work together? Write it here and your email app will open with the message ready to send.</p>
+  <form id="form">
+    <label for="who">Name</label><input id="who" name="who" autocomplete="name" required>
+    <label for="msg">Message</label><textarea id="msg" name="msg" rows="5" required></textarea>
+    <button class="btn">Open in email</button>
+  </form>
 </section>
 </main>
 
-<footer id="contact" class="band end">
-  <h2>Have something to build?</h2>
-  <a class="mail" href="mailto:vishrut.vats.developer@gmail.com">vishrut.vats.developer@gmail.com</a>
-  <p><a href="https://www.linkedin.com/in/vishrut-vats/">LinkedIn</a> <a href="https://github.com/vishrutvats-dev">GitHub</a> <a href="https://leetcode.com/u/vishrutvats">LeetCode</a></p>
-  <p>Bengaluru, India</p>
+<footer>
+  <a class="up" href="#home" aria-label="Back to top"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8l5-5 5 5M3 13l5-5 5 5"/></svg></a>
+  <p><a href="https://www.linkedin.com/in/vishrut-vats/">LinkedIn</a><a href="https://github.com/vishrutvats-dev">GitHub</a><a href="https://leetcode.com/u/vishrutvats">LeetCode</a><a href="mailto:vishrut.vats.developer@gmail.com">Email</a></p>
+  <p>Vishrut Vats, Bengaluru</p>
 </footer>
-<script src="canvas.js"></script>
+<script src="data.js"></script>
+<script src="main.js"></script>
 </body>
 </html>

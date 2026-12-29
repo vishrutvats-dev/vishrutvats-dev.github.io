@@ -1,0 +1,68 @@
+// All site content lives here. Edit this file to update the site.
+const DATA = {
+  tech: [
+    { name: 'React', icon: 'react/react-original' },
+    { name: 'Next.js', icon: 'nextjs/nextjs-original' },
+    { name: 'TypeScript', icon: 'typescript/typescript-original' },
+    { name: 'Python', icon: 'python/python-original' },
+    { name: 'FastAPI', icon: 'fastapi/fastapi-original' },
+    { name: 'Node.js', icon: 'nodejs/nodejs-original' },
+    { name: 'Swift', icon: 'swift/swift-original' },
+    { name: 'AWS', icon: 'amazonwebservices/amazonwebservices-plain-wordmark' },
+    { name: 'MongoDB', icon: 'mongodb/mongodb-original' },
+    { name: 'Azure DevOps', icon: 'azuredevops/azuredevops-original' },
+  ],
+
+  // Dates are 'YYYY-MM'. Leave `to` out for the current role.
+  timeline: [
+    { label: 'Razorpay', note: 'Software Engineer Intern', from: '2020-01', to: '2020-04', kind: 'b' },
+    { label: 'PwC', note: 'Associate Software Engineer', from: '2020-09', to: '2024-06', kind: 'a' },
+    { label: 'PwC', note: 'Senior Associate', from: '2024-07', to: '2024-10', kind: 'a' },
+    { label: 'Publicis Sapient', note: 'Senior Associate Software Engineer', from: '2024-12', kind: 'c' },
+  ],
+  certs: [
+    { label: 'Cloud Practitioner', at: '2021-05' },
+    { label: 'Architect, Associate', at: '2024-04' },
+    { label: 'Architect, Professional', at: '2025-07' },
+  ],
+
+  jobs: [
+    { company: 'Publicis Sapient', when: 'Dec 2024 to present', role: 'Senior Associate Software Engineer, consulting on-site for Kotak Mahindra Bank', points: [
+      'Leads engineering on Kotak FYN, the bank\u2019s corporate banking platform.',
+      'Replaced legacy services with Python and FastAPI microservices for high-throughput B2B transactions.',
+      'Set up Azure CI/CD pipelines that ship containerised services to production.',
+    ] },
+    { company: 'PwC', when: 'Sept 2020 to Oct 2024', role: 'Associate to Senior Associate Software Engineer, Fortune 500 clients', points: [
+      'Delivered web and mobile products in React, React Native and Swift for banking, retail, healthcare and insurance.',
+      'Built REST APIs and middleware in Python, FastAPI and Node.js.',
+      'Appreciated by Kaiser Permanente and The Coca-Cola Company for clean code and architecture.',
+    ] },
+    { company: 'Razorpay', when: 'Jan to Apr 2020', role: 'Software Engineer Intern', points: [
+      'Automated Virtual Private Address (VPA) verification and customer onboarding with Python.',
+    ] },
+  ],
+
+  // Which technology was used where, from the resume and LinkedIn.
+  used: {
+    'Publicis Sapient': ['React', 'Next.js', 'Module Federation', 'Python', 'FastAPI', 'Azure CI/CD'],
+    PwC: ['React', 'React Native', 'Swift', 'Python', 'FastAPI', 'Node.js', 'Reactflow and Recharts', 'Auth0', 'Jest'],
+    Razorpay: ['Python'],
+    'Side projects': ['React', 'React Native', 'JavaScript'],
+  },
+
+  // Percentages from the resume. `min` draws a range.
+  impact: [
+    { label: 'Legacy Objective-C code migrated to Swift', where: 'PwC', value: 67 },
+    { label: 'Faster transaction processing', where: 'PwC', min: 15, value: 50 },
+    { label: 'Faster detection of fraudulent transactions', where: 'Razorpay', value: 25 },
+    { label: 'Faster screen loads on Customer 360', where: 'Publicis Sapient', value: 10 },
+    { label: 'Growth in VPA creation', where: 'Razorpay', value: 10 },
+  ],
+
+  projects: [
+    { art: 'mfe', field: '#3454d1', name: 'Corporate onboarding', kind: 'Micro-frontend platform', text: 'Two products built from scratch for Kotak FYN and joined with React Module Federation. One onboarding flow now serves 500+ corporate accounts across 40+ corporate profiles.', note: 'Client work. The picture is an illustration, not the real screen.' },
+    { art: 'c360', field: '#0f8f86', name: 'Customer 360', kind: 'Banking web app', text: 'A server-rendered Next.js application that gives a 360-degree view of affluent customers, built with custom hooks and API routes.', note: 'Client work. The picture is an illustration, not the real screen.' },
+    { art: 'bricks', field: '#e4572e', name: 'Red Brick White Brick', kind: 'Grid game, playable here', text: 'Tap a cell and it turns red; the last red one turns white again. Built in both React and React Native.', links: [['React code', 'https://github.com/vishrutvats-dev/red-brick-white-brick'], ['React Native code', 'https://github.com/vishrutvats-dev/react-native-red-brick-white-brick']] },
+    { art: 'news', field: '#7a3fb0', name: 'News Communique', kind: 'Machine learning classifier', text: 'A three-person university project that reads news snippets and sorts them into categories such as sport, business, and science and technology.' },
+  ],
+};
