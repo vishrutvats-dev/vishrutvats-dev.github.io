@@ -1,7 +1,7 @@
-:root{color-scheme:dark;--bg:#16181d;--panel:#20242c;--line:#363c48;--ink:#eef1f6;--soft:#b3bccb;--a:#2fe0c2;--b:#6f95ff;--c:#ff8663;--head:"Red Hat Display",system-ui,sans-serif}
+:root{color-scheme:dark;--bg:#16181d;--panel:#20242c;--line:#363c48;--ink:#eef1f6;--soft:#b3bccb;--a:#2fe0c2;--b:#6f95ff;--c:#ff8663;--d:#d6a4ff;--head:var(--font-display),system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:56px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--font-text),system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,p,ul,dl,dd,figure{margin:0}
 h1,h2,h3{font-family:var(--head);line-height:1.12;text-wrap:balance}
 a{color:inherit}
@@ -11,7 +11,7 @@ main>section{padding-top:clamp(72px,9vw,128px)}
 h2{font-size:clamp(36px,4.6vw,52px);font-weight:800;text-align:center;margin-bottom:clamp(40px,5vw,64px)!important}
 h2::after{content:"";display:block;width:148px;height:16px;margin:14px auto 0;background:radial-gradient(circle at 8px 8px,var(--a) 5px,#0000 5.6px),radial-gradient(circle at 74px 8px,var(--b) 5px,#0000 5.6px),radial-gradient(circle at 140px 8px,var(--c) 5px,#0000 5.6px),linear-gradient(var(--line),var(--line)) 8px 7px/132px 2px no-repeat}
 h3{font-size:24px;font-weight:700}
-.btn{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:0 26px;border:2px solid var(--a);background:none;color:var(--a);font:600 17px "Red Hat Text",sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:0 26px;border:2px solid var(--a);background:none;color:var(--a);font:600 17px var(--font-text),sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
 .btn:hover{background:var(--a);color:var(--bg)}
 svg path{vector-effect:none}
 .btn svg,.up svg{width:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -64,7 +64,7 @@ figcaption p{color:var(--soft);margin:4px 0 24px}
 .graph svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke-width:2}
 .graph path{opacity:.6;transition:opacity .2s}
 .graph div{position:relative;display:flex;flex-direction:column;justify-content:space-around;gap:4px}
-.graph button{min-height:40px;padding:0 12px;background:var(--panel);border:0;border-left:4px solid var(--k,var(--line));color:var(--ink);font:500 15px/1.2 "Red Hat Text",sans-serif;text-align:left;cursor:pointer;transition:opacity .2s}
+.graph button{min-height:40px;padding:0 12px;background:var(--panel);border:0;border-left:4px solid var(--k,var(--line));color:var(--ink);font:500 15px/1.2 var(--font-text),sans-serif;text-align:left;cursor:pointer;transition:opacity .2s}
 .graph .l button{border-left:0;border-right:4px solid var(--k);min-height:52px;font-weight:600}
 .graph.on path,.graph.on button{opacity:.16}
 .graph.on .hit{opacity:1}

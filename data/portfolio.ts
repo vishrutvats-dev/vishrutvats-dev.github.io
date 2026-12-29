@@ -1,5 +1,27 @@
 // All site content lives here. Edit this file to update the site.
-const DATA = {
+export type Tone = 'a' | 'b' | 'c' | 'd';
+export type Art = 'onboarding' | 'customer360' | 'bricks' | 'news';
+
+export interface Tech { name: string; icon: string }
+export interface TimelineEntry { label: string; note: string; from: string; to?: string; kind: Tone }
+export interface Certification { label: string; at: string }
+export interface Job { company: string; when: string; role: string; points: string[] }
+export interface Impact { label: string; where: string; value: number; min?: number }
+export interface Project { art: Art; field: string; name: string; kind: string; text: string; note?: string; links?: [label: string, url: string][] }
+
+interface Portfolio {
+  email: string;
+  tech: Tech[];
+  timeline: TimelineEntry[];
+  certs: Certification[];
+  jobs: Job[];
+  used: Record<string, string[]>;
+  impact: Impact[];
+  projects: Project[];
+}
+
+export const portfolio: Portfolio = {
+  email: 'vishrut.vats.developer@gmail.com',
   tech: [
     { name: 'React', icon: 'react/react-original' },
     { name: 'Next.js', icon: 'nextjs/nextjs-original' },
@@ -60,9 +82,15 @@ const DATA = {
   ],
 
   projects: [
-    { art: 'mfe', field: '#3454d1', name: 'Corporate onboarding', kind: 'Micro-frontend platform', text: 'Two products built from scratch for Kotak FYN and joined with React Module Federation. One onboarding flow now serves 500+ corporate accounts across 40+ corporate profiles.', note: 'Client work. The picture is an illustration, not the real screen.' },
-    { art: 'c360', field: '#0f8f86', name: 'Customer 360', kind: 'Banking web app', text: 'A server-rendered Next.js application that gives a 360-degree view of affluent customers, built with custom hooks and API routes.', note: 'Client work. The picture is an illustration, not the real screen.' },
+    { art: 'onboarding', field: '#3454d1', name: 'Corporate onboarding', kind: 'Micro-frontend platform', text: 'Two products built from scratch for Kotak FYN and joined with React Module Federation. One onboarding flow now serves 500+ corporate accounts across 40+ corporate profiles.', note: 'Client work. The picture is an illustration, not the real screen.' },
+    { art: 'customer360', field: '#0f8f86', name: 'Customer 360', kind: 'Banking web app', text: 'A server-rendered Next.js application that gives a 360-degree view of affluent customers, built with custom hooks and API routes.', note: 'Client work. The picture is an illustration, not the real screen.' },
     { art: 'bricks', field: '#e4572e', name: 'Red Brick White Brick', kind: 'Grid game, playable here', text: 'Tap a cell and it turns red; the last red one turns white again. Built in both React and React Native.', links: [['React code', 'https://github.com/vishrutvats-dev/red-brick-white-brick'], ['React Native code', 'https://github.com/vishrutvats-dev/react-native-red-brick-white-brick']] },
     { art: 'news', field: '#7a3fb0', name: 'News Communique', kind: 'Machine learning classifier', text: 'A three-person university project that reads news snippets and sorts them into categories such as sport, business, and science and technology.' },
   ],
 };
+
+const placeTones: Record<string, Tone> = { 'Publicis Sapient': 'c', PwC: 'a', Razorpay: 'b', 'Side projects': 'd' };
+
+/** CSS colour for a tone, and for the workplace that uses it. */
+export const toneColor = (tone: Tone) => `var(--${tone})`;
+export const placeColor = (place: string) => toneColor(placeTones[place] ?? 'd');
