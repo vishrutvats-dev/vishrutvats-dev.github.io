@@ -30,3 +30,103 @@
   - img "Illustration of news snippets being sorted into categories": Sport Business Science and tech United States Entertainment Model
   - heading "News Communique Machine learning classifier" [level=3]
   - paragraph: A three-person university project that reads news snippets and sorts them into categories such as sport, business, and science and technology.
+- article:
+  - group "Expandable product list":
+    - list:
+      - listitem:
+        - button "Product 1"
+      - listitem:
+        - button "Product 2"
+  - heading "Expand Sub Products Nested product list, playable here" [level=3]
+  - paragraph: Open a product to see its sub-products, down to any depth. One React component handles every level.
+  - link "Product list code":
+    - /url: https://github.com/vishrutvats-dev/react-next-machine-coding/tree/main/expand-sub-products
+- article:
+  - group "Product table with pages":
+    - region "Products":
+      - table:
+        - rowgroup:
+          - row "Id Brand Category Price Rating":
+            - columnheader "Id"
+            - columnheader "Brand"
+            - columnheader "Category"
+            - columnheader "Price"
+            - columnheader "Rating"
+        - rowgroup:
+          - row /1 Brand 1 beauty \d+\.\d+ 4\.5/:
+            - cell "1"
+            - cell "Brand 1"
+            - cell "beauty"
+            - cell /\d+\.\d+/
+            - cell "4.5"
+          - row /2 Brand 2 beauty \d+\.\d+ 4\.5/:
+            - cell "2"
+            - cell "Brand 2"
+            - cell "beauty"
+            - cell /\d+\.\d+/
+            - cell "4.5"
+          - row /3 Brand 3 beauty \d+\.\d+ 4\.5/:
+            - cell "3"
+            - cell "Brand 3"
+            - cell "beauty"
+            - cell /\d+\.\d+/
+            - cell "4.5"
+          - row /4 Brand 4 beauty \d+\.\d+ 4\.5/:
+            - cell "4"
+            - cell "Brand 4"
+            - cell "beauty"
+            - cell /\d+\.\d+/
+            - cell "4.5"
+          - row /5 Brand 5 beauty \d+\.\d+ 4\.5/:
+            - cell "5"
+            - cell "Brand 5"
+            - cell "beauty"
+            - cell /\d+\.\d+/
+            - cell "4.5"
+          - row /6 Brand 6 beauty \d+\.\d+ 4\.5/:
+            - cell "6"
+            - cell "Brand 6"
+            - cell "beauty"
+            - cell /\d+\.\d+/
+            - cell "4.5"
+          - row /7 Brand 7 beauty \d+\.\d+ 4\.5/:
+            - cell "7"
+            - cell "Brand 7"
+            - cell "beauty"
+            - cell /\d+\.\d+/
+            - cell "4.5"
+          - row /8 Brand 8 beauty \d+\.\d+ 4\.5/:
+            - cell "8"
+            - cell "Brand 8"
+            - cell "beauty"
+            - cell /\d+\.\d+/
+            - cell "4.5"
+          - row /9 Brand 9 beauty \d+\.\d+ 4\.5/:
+            - cell "9"
+            - cell "Brand 9"
+            - cell "beauty"
+            - cell /\d+\.\d+/
+            - cell "4.5"
+          - row /\d+ - beauty \d+\.\d+ 4\.5/:
+            - cell /\d+/
+            - cell "-"
+            - cell "beauty"
+            - cell /\d+\.\d+/
+            - cell "4.5"
+    - navigation "Table pages":
+      - button "Previous page" [disabled]: ◀
+      - button "Page 1"
+      - button "Page 2"
+      - button "Page 3"
+      - button "Page 4"
+      - button "Page 5"
+      - button "Page 6"
+      - button "Page 7"
+      - button "Page 8"
+      - button "Page 9"
+      - button /Page \d+/
+      - button "Next page": ▶
+  - heading "Table with Pagination Data table, playable here" [level=3]
+  - paragraph: /Loads \d+ products from a public API and shows them ten to a page\. Built in React and TypeScript without a table library\./
+  - link "Table code":
+    - /url: https://github.com/vishrutvats-dev/react-next-machine-coding/tree/main/table-with-pagination

@@ -1,6 +1,6 @@
 // All site content lives here. Edit this file to update the site.
 export type Tone = 'a' | 'b' | 'c' | 'd';
-export type Art = 'onboarding' | 'customer360' | 'bricks' | 'news';
+export type Art = 'onboarding' | 'customer360' | 'bricks' | 'news' | 'subproducts' | 'table';
 
 export interface Tech { name: string; icon: string }
 export interface TimelineEntry { label: string; note: string; from: string; to?: string; kind: Tone }
@@ -86,6 +86,8 @@ export const portfolio: Portfolio = {
     { art: 'customer360', field: '#0f8f86', name: 'Customer 360', kind: 'Banking web app', text: 'A server-rendered Next.js application that gives a 360-degree view of affluent customers, built with custom hooks and API routes.', note: 'Client work. The picture is an illustration, not the real screen.' },
     { art: 'bricks', field: '#e4572e', name: 'Red Brick White Brick', kind: 'Grid game, playable here', text: 'Tap a cell and it turns red; the last red one turns white again. Built in both React and React Native.', links: [['React code', 'https://github.com/vishrutvats-dev/red-brick-white-brick'], ['React Native code', 'https://github.com/vishrutvats-dev/react-native-red-brick-white-brick']] },
     { art: 'news', field: '#7a3fb0', name: 'News Communique', kind: 'Machine learning classifier', text: 'A three-person university project that reads news snippets and sorts them into categories such as sport, business, and science and technology.' },
+    { art: 'subproducts', field: '#b8336a', name: 'Expand Sub Products', kind: 'Nested product list, playable here', text: 'Open a product to see its sub-products, down to any depth. One React component handles every level.', links: [['Product list code', 'https://github.com/vishrutvats-dev/react-next-machine-coding/tree/main/expand-sub-products']] },
+    { art: 'table', field: '#2b7a4b', name: 'Table with Pagination', kind: 'Data table, playable here', text: 'Loads 95 products from a public API and shows them ten to a page. Built in React and TypeScript without a table library.', links: [['Table code', 'https://github.com/vishrutvats-dev/react-next-machine-coding/tree/main/table-with-pagination']] },
   ],
 };
 

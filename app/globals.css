@@ -92,6 +92,28 @@ figcaption p{color:var(--soft);margin:4px 0 24px}
 .board button{border:0;background:#f4f5f7;cursor:pointer;transition:background .15s}
 .board button[aria-pressed=true]{background:#e5342b}
 
+.tree{height:320px;font-size:16px}
+.pager{height:460px}
+.tree{padding:20px;overflow:auto}
+.tree ul{list-style:none;padding:0}
+.tree ul ul{padding-left:24px}
+.tree button,.tree span{display:block;width:100%;min-height:40px;padding:8px 8px 8px 32px;line-height:24px}
+.tree button{position:relative;border:0;background:none;color:inherit;font:inherit;line-height:24px;text-align:left;cursor:pointer}
+.tree button:hover{background:var(--panel)}
+.tree button::before{content:"";position:absolute;left:10px;top:15px;width:8px;height:8px;border:solid var(--a);border-width:2px 2px 0 0;transform:rotate(45deg);transition:transform .15s}
+.tree button[aria-expanded=true]::before{transform:rotate(135deg)}
+.shot .pager{display:flex;flex-direction:column}
+.pager .rows{flex:1;overflow:auto}
+.pager table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.3}
+.pager th,.pager td{padding:8px 12px;text-align:left;border-bottom:1px solid var(--line)}
+.pager th{position:sticky;top:0;background:var(--panel)}
+.pager .rows p{padding:20px 12px;color:var(--soft)}
+.pager nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;padding:10px}
+.pager nav button{width:32px;height:32px;padding:0;border:1px solid var(--line);background:none;color:var(--ink);font:500 14px var(--font-text),sans-serif;cursor:pointer}
+.pager nav button:hover:enabled{border-color:var(--a)}
+.pager nav button:disabled{opacity:.4;cursor:default}
+.pager nav button[aria-current]{background:var(--a);border-color:var(--a);color:var(--bg)}
+
 .contact{max-width:640px;padding-bottom:110px}
 form{display:grid;gap:8px;margin-top:28px}
 form label{font-weight:600;margin-top:8px}

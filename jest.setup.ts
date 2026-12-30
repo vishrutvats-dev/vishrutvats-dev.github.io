@@ -26,6 +26,7 @@ beforeEach(() => {
   FakeIntersectionObserver.instances = [];
   FakeResizeObserver.instances = [];
   Object.assign(globalThis, { IntersectionObserver: FakeIntersectionObserver, ResizeObserver: FakeResizeObserver });
+  globalThis.fetch = jest.fn(() => new Promise<Response>(() => {})); // never answers unless a test says so
   window.matchMedia = jest.fn().mockReturnValue({ matches: false });
   HTMLCanvasElement.prototype.getContext = jest.fn().mockReturnValue(null);
 });

@@ -3,10 +3,13 @@ import userEvent from '@testing-library/user-event';
 import { BrickGame } from '@/components/BrickGame';
 import { Contact } from '@/components/Contact';
 import { Nav } from '@/components/Nav';
+import { ProductTable } from '@/components/ProductTable';
 import { SkillGraph } from '@/components/SkillGraph';
+import { SubProducts } from '@/components/SubProducts';
 import { Timeline } from '@/components/Timeline';
 import { portfolio } from '@/data/portfolio';
 import { buildMailto } from '@/lib/mailto';
+import { products } from '../e2e/products';
 import { FakeIntersectionObserver, FakeResizeObserver } from '../jest.setup';
 
 // jsdom cannot open mail links, so the form is given an in-page link to follow instead
@@ -22,6 +25,51 @@ describe('BrickGame', () => {
 
     await user.click(screen.getByRole('button', { name: 'Brick 1' }));
     expect(red()).toEqual([screen.getByRole('button', { name: 'Brick 1' })]);
+  });
+});
+
+describe('SubProducts', () => {
+  it('opens each level on its own and closes it again', async () => {
+    const user = userEvent.setup();
+    render(<SubProducts />);
+    expect(screen.queryByText('Product 1.1')).not.toBeInTheDocument();
+
+    for (const name of ['Product 1', 'Product 1.2', 'Product 1.2.1']) await user.click(screen.getByRole('button', { name }));
+    expect(screen.getByText('Product 1.2.1.1')).toBeInTheDocument();
+    expect(screen.queryByText('Product 2.1')).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Product 1.1' })).not.toBeInTheDocument();
+
+    await user.click(screen.getByRole('button', { name: 'Product 1' }));
+    expect(screen.queryByText('Product 1.1')).not.toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Product 1' })).toHaveAttribute('aria-expanded', 'false');
+  });
+});
+
+describe('ProductTable', () => {
+  const ids = () => screen.getAllByRole('row').slice(1).map((row) => row.firstChild!.textContent);
+  const reply = (response: object) => jest.mocked(fetch).mockResolvedValue(response as Response);
+
+  it('moves through the pages and stops at both ends', async () => {
+    const user = userEvent.setup();
+    reply({ ok: true, json: async () => ({ products }) });
+    render(<ProductTable />);
+    expect(screen.getByRole('status')).toHaveTextContent('Loading products');
+    expect(await screen.findByRole('button', { name: 'Previous page' })).toBeDisabled();
+    expect(ids()).toEqual(['1', '2', '3', '4', '5', '6', '7', '8', '9', '10']);
+
+    await user.click(screen.getByRole('button', { name: 'Next page' }));
+    expect(ids()[0]).toBe('11');
+    await user.click(screen.getByRole('button', { name: 'Previous page' }));
+    expect(ids()[0]).toBe('1');
+    await user.click(screen.getByRole('button', { name: 'Page 10' }));
+    expect(ids()).toEqual(['91', '92', '93', '94', '95']);
+    expect(screen.getByRole('button', { name: 'Next page' })).toBeDisabled();
+  });
+
+  it('says so when the products cannot be loaded', async () => {
+    reply({ ok: false, status: 500 });
+    render(<ProductTable />);
+    expect(await screen.findByText(/could not be loaded/)).toBeInTheDocument();
   });
 });
 

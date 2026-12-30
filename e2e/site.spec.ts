@@ -34,6 +34,19 @@ test('brick game keeps one red brick', async ({ page }) => {
   await expect(game.getByRole('button', { pressed: true })).toHaveAccessibleName('Brick 9');
 });
 
+test('product list opens level by level', async ({ page }) => {
+  const list = page.getByRole('group', { name: 'Expandable product list' });
+  for (const name of ['Product 2', 'Product 2.2', 'Product 2.2.1']) await list.getByRole('button', { name, exact: true }).click();
+  await expect(list.getByText('Product 2.2.1.1')).toBeVisible();
+});
+
+test('product table changes page', async ({ page }) => {
+  const table = page.getByRole('group', { name: 'Product table with pages' });
+  await table.getByRole('button', { name: 'Page 10', exact: true }).click();
+  await expect(table.getByRole('cell', { name: 'Brand 95' })).toBeVisible();
+  await expect(table.getByRole('row')).toHaveCount(6);
+});
+
 test('contact form opens an email with the message', async ({ page }) => {
   const devtools = await page.context().newCDPSession(page);
   await devtools.send('Page.enable');

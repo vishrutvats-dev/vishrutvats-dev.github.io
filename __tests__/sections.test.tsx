@@ -68,6 +68,9 @@ describe('Projects', () => {
     expect(screen.getAllByText(/illustration, not the real screen/)).toHaveLength(2);
     expect(screen.getAllByRole('img')).toHaveLength(3);
     expect(screen.getByRole('link', { name: 'React code' })).toHaveAttribute('href', 'https://github.com/vishrutvats-dev/red-brick-white-brick');
+    for (const [name, folder] of [['Product list code', 'expand-sub-products'], ['Table code', 'table-with-pagination']]) {
+      expect(screen.getByRole('link', { name })).toHaveAttribute('href', `https://github.com/vishrutvats-dev/react-next-machine-coding/tree/main/${folder}`);
+    }
     expect(container).toMatchSnapshot();
   });
 });

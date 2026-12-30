@@ -1,13 +1,17 @@
 import type { ComponentType, CSSProperties } from 'react';
 import { type Art, portfolio } from '@/data/portfolio';
 import { BrickGame } from './BrickGame';
+import { ProductTable } from './ProductTable';
 import { Customer360Art, NewsArt, OnboardingArt } from './ProjectArt';
+import { SubProducts } from './SubProducts';
 
 const pictures: Record<Art, ComponentType> = {
   onboarding: OnboardingArt,
   customer360: Customer360Art,
   bricks: BrickGame,
   news: NewsArt,
+  subproducts: SubProducts,
+  table: ProductTable,
 };
 
 export function Projects() {

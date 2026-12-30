@@ -1424,6 +1424,134 @@ exports[`Projects labels client pictures as illustrations and links the public c
           </p>
         </div>
       </article>
+      <article
+        class="proj"
+        style="--f: #b8336a;"
+      >
+        <div
+          class="shot"
+        >
+          <div
+            aria-label="Expandable product list"
+            class="tree"
+            role="group"
+          >
+            <ul>
+              <li>
+                <button
+                  aria-expanded="false"
+                  type="button"
+                >
+                  Product 1
+                </button>
+              </li>
+              <li>
+                <button
+                  aria-expanded="false"
+                  type="button"
+                >
+                  Product 2
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="info"
+        >
+          <h3>
+            Expand Sub Products
+            <span>
+              Nested product list, playable here
+            </span>
+          </h3>
+          <p>
+            Open a product to see its sub-products, down to any depth. One React component handles every level.
+          </p>
+          <a
+            href="https://github.com/vishrutvats-dev/react-next-machine-coding/tree/main/expand-sub-products"
+          >
+            Product list code
+          </a>
+        </div>
+      </article>
+      <article
+        class="proj"
+        style="--f: #2b7a4b;"
+      >
+        <div
+          class="shot"
+        >
+          <div
+            aria-label="Product table with pages"
+            class="pager"
+            role="group"
+          >
+            <div
+              aria-label="Products"
+              class="rows"
+              role="region"
+              tabindex="0"
+            >
+              <table>
+                <thead>
+                  <tr>
+                    <th
+                      scope="col"
+                    >
+                      Id
+                    </th>
+                    <th
+                      scope="col"
+                    >
+                      Brand
+                    </th>
+                    <th
+                      scope="col"
+                    >
+                      Category
+                    </th>
+                    <th
+                      scope="col"
+                    >
+                      Price
+                    </th>
+                    <th
+                      scope="col"
+                    >
+                      Rating
+                    </th>
+                  </tr>
+                </thead>
+                <tbody />
+              </table>
+              <p
+                role="status"
+              >
+                Loading products
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="info"
+        >
+          <h3>
+            Table with Pagination
+            <span>
+              Data table, playable here
+            </span>
+          </h3>
+          <p>
+            Loads 95 products from a public API and shows them ten to a page. Built in React and TypeScript without a table library.
+          </p>
+          <a
+            href="https://github.com/vishrutvats-dev/react-next-machine-coding/tree/main/table-with-pagination"
+          >
+            Table code
+          </a>
+        </div>
+      </article>
     </div>
   </section>
 </div>
